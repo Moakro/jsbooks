@@ -92,6 +92,18 @@ const records: Record[] = [];
 // 1a. scripture verses + preface — walk all scripture slugs under content/scripture/
 const scriptureRoot = join(CONTENT, "scripture");
 
+// 관계성 분석·의미 검색은 한문 원문이 아니라 한글본으로 임베딩한다.
+// 한문+독음 원문은 현대 한국어 경전(동곡비서·화은당실기 등)과 의미 비교가 되지 않는다.
+// 레코드 id·href·snippet 은 원문(사이트 표시본) anchor 그대로 두고, 임베딩 텍스트만
+// canonical 매핑(한자 문장 anchor → 한글 문장)의 한글 문장으로 바꾼다.
+// 주의: 한글본 md 의 `^anchor` 는 원문 문장 anchor 와 번호가 어긋나는 곳이 있어
+// (예: 한글본 ^2-4-10 본문 = 원문 ^2-4-11) anchor 이름 매칭을 쓰면 안 된다.
+const EMBED_TEXT_FROM: { [slug: string]: string } = {
+  cheonjigaebyeokgyeong: "_mappings/cheonjigaebyeokgyeong-canonical.json",
+};
+const embedTextBySlug = new Map<string, Map<string, string>>();
+const embedTextMissing = new Map<string, string[]>();
+
 // Admin-only 한글 백업본은 한자본과 동일 본문이라 near-1.0 가짜 매칭을 만든다.
 // 임베딩(검색·correspondence)에서 완전히 제외. (사이트 검색·feed·AI 에서도 차단됨)
 const EXCLUDED_SCRIPTURE_SLUGS = new Set<string>([
@@ -202,8 +214,9 @@ function processVerseFile(opts: {
   for (const item of items) {
     const verseId = item.id;
     const verseNum = item.num;
-    const text = stripWikilinks(item.text);
-    if (!text) continue;
+    const displayText = stripWikilinks(item.text);
+    if (!displayText) continue;
+    const text = embedTextFor(scriptureSlug, verseId, displayText);
 
     const id = hierarchical
       ? `scripture:${scriptureSlug}:${vol}:${chap}:${verseId}`
@@ -222,13 +235,38 @@ function processVerseFile(opts: {
         kind: "scripture",
         title,
         href,
-        snippet: snippet(text),
+        snippet: snippet(displayText),
         scriptureSlug,
         ...(hierarchical ? { vol, chap, verse: verseNum } : { verse: verseNum }),
         verseId,
       },
     });
   }
+}
+
+/** 원문 문장 anchor → 한글 문장 (canonical 매핑 JSON `verses[anchor].hangeul`). */
+function loadEmbedTexts(mappingPath: string): Map<string, string> {
+  const map = new Map<string, string>();
+  const json = JSON.parse(readFileSync(join(scriptureRoot, mappingPath), "utf8"));
+  for (const [anchor, v] of Object.entries<any>(json.verses ?? {})) {
+    const t = stripWikilinks(String(v?.hangeul ?? ""));
+    if (t) map.set(anchor, t);
+  }
+  return map;
+}
+
+for (const [slug, mappingPath] of Object.entries(EMBED_TEXT_FROM)) {
+  embedTextBySlug.set(slug, loadEmbedTexts(mappingPath));
+  embedTextMissing.set(slug, []);
+}
+
+function embedTextFor(slug: string, anchor: string, displayText: string): string {
+  const map = embedTextBySlug.get(slug);
+  if (!map) return displayText;
+  const t = map.get(anchor);
+  if (t) return t;
+  embedTextMissing.get(slug)!.push(anchor);
+  return displayText; // 한글본에 해당 anchor 가 없으면 원문 유지 (아래에서 경고)
 }
 
 for (const slug of readdirSync(scriptureRoot)) {
@@ -277,16 +315,16 @@ for (const slug of readdirSync(scriptureRoot)) {
       const prefaceItems = parseSentencesFlat(body);
       if (prefaceItems.length > 0) {
         for (const item of prefaceItems) {
-          const text = stripWikilinks(item.text);
-          if (!text) continue;
+          const displayText = stripWikilinks(item.text);
+          if (!displayText) continue;
           records.push({
             id: `scripture:${slug}:${item.id}`,
-            text,
+            text: embedTextFor(slug, item.id, displayText),
             metadata: {
               kind: "scripture",
               title: `${scriptureName} 서(序) ^${item.id}`,
               href: `/library/${slug}/preface/#${item.id}`,
-              snippet: snippet(text),
+              snippet: snippet(displayText),
               scriptureSlug: slug,
               verseId: item.id,
             },
@@ -342,6 +380,14 @@ for (const kind of cardKinds) {
         snippet: snippet(text),
       },
     });
+  }
+}
+
+for (const [slug, missing] of embedTextMissing) {
+  const used = records.filter((r) => r.metadata.scriptureSlug === slug).length - missing.length;
+  console.log(`embed text: ${slug} ← ${EMBED_TEXT_FROM[slug]} (${used} anchors)`);
+  if (missing.length) {
+    console.warn(`⚠ ${slug}: 한글본에 없는 anchor ${missing.length}건 — 원문으로 임베딩: ${missing.join(", ")}`);
   }
 }
 
