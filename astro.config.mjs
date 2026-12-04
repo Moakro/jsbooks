@@ -10,6 +10,24 @@ import archiveCandidatesDev from './scripts/vite-archive-candidates.mjs';
 import cloudflare from '@astrojs/cloudflare';
 
 import sitemap from '@astrojs/sitemap';
+import { statSync } from 'node:fs';
+import { basename } from 'node:path';
+
+// dev 서버 포트 — 여러 Orca worktree에서 동시에 `pnpm dev`를 띄워도 겹치지 않게.
+// - PORT 환경변수가 있으면 그 값 (예: 카카오맵 키가 등록된 4321이 필요할 때 `PORT=4321 pnpm dev`)
+// - 원래 폴더(main, .git이 디렉터리) → 4321
+// - worktree(.git이 파일) → 폴더 이름 해시로 4400~4899 중 하나 (겹치면 Astro가 다음 빈 포트로 넘어감)
+function devPort() {
+  if (process.env.PORT) return Number(process.env.PORT);
+  let isWorktree = false;
+  try {
+    isWorktree = statSync('.git').isFile();
+  } catch {}
+  if (!isWorktree) return 4321;
+  let h = 0;
+  for (const c of basename(process.cwd())) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return 4400 + (h % 500);
+}
 
 // https://astro.build/config
 export default defineConfig({
@@ -17,6 +35,8 @@ export default defineConfig({
   site: 'https://jsbooks.wiki',
 
   // /admin/ 경로(dev 전용 매핑 도구 등)와 admin 전용 경전(한글본 백업)은 sitemap에서 제외.
+  server: { port: devPort() },
+
   integrations: [
     svelte(),
     sitemap({

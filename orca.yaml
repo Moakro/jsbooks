@@ -1,0 +1,16 @@
+scripts:
+  setup: |
+    # 새 Orca worktree 준비: git 밖 설정 파일 복사(권한 600, 값 출력 없음) + 패키지 설치.
+    ROOT="$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")"
+    # .env — VAULT_PATH 줄은 빼고 복사한다. 원래 폴더의 VAULT_PATH(=main의 content/)를 그대로 쓰면
+    # 이 worktree의 admin 도구가 main 폴더의 vault를 고치게 되므로, 기본값(<worktree>/content)을 쓰게 한다.
+    if [ ! -f .env ] && [ -f "$ROOT/.env" ]; then
+      (umask 077; grep -v '^VAULT_PATH=' "$ROOT/.env" > .env || true)
+      chmod 600 .env
+    fi
+    # wrangler 로컬 시크릿(있을 때만)
+    for f in .dev.vars comments-worker/.dev.vars worker/.dev.vars; do
+      if [ ! -f "$f" ] && [ -f "$ROOT/$f" ]; then cp -p "$ROOT/$f" "$f"; chmod 600 "$f"; fi
+    done
+    PNPM="$(command -v pnpm || ls -1 "$HOME"/.nvm/versions/node/*/bin/pnpm 2>/dev/null | tail -n 1)"
+    "$PNPM" install --frozen-lockfile
