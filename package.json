@@ -14,7 +14,9 @@
     "embed": "node --experimental-strip-types --no-warnings scripts/embed.ts",
     "build:correspondences": "node --experimental-strip-types --no-warnings scripts/build-correspondences.ts",
     "generate-types": "wrangler types",
-    "deploy": "pnpm run build && wrangler deploy"
+    "deploy": "pnpm run build && wrangler deploy",
+    "build:engine-parallels": "node scripts/build-engine-parallels.mjs --out content/_data/engine-parallels-payload.json",
+    "test:engine-parallels": "node --test scripts/build-engine-parallels.test.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^13.3.1",
