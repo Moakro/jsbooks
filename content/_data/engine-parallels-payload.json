@@ -1,0 +1,608 @@
+{
+  "source": "jsbooks-correspondences",
+  "model": "bge-m3",
+  "pairs": [
+    {
+      "from": "cheonji@-#1-1-3",
+      "to": "donggok@-#1-1-752",
+      "origin": "human",
+      "similarity": 0.7292,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#1-3-3",
+      "to": "donggok@-#1-1-751",
+      "origin": "engine",
+      "similarity": 0.7412
+    },
+    {
+      "from": "cheonji@-#2-1-2",
+      "to": "donggok@-#1-1-449",
+      "origin": "human",
+      "similarity": 0.7103,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#2-1-2",
+      "to": "donggok@-#1-1-463",
+      "origin": "human",
+      "similarity": 0.7149,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#2-1-7",
+      "to": "donggok@-#1-1-92",
+      "origin": "engine",
+      "similarity": 0.7621
+    },
+    {
+      "from": "cheonji@-#2-10-20",
+      "to": "donggok@-#1-1-433",
+      "origin": "human",
+      "similarity": 0.7509,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#2-4-11",
+      "to": "donggok@-#1-1-92",
+      "origin": "engine",
+      "similarity": 0.7012
+    },
+    {
+      "from": "cheonji@-#3-1-10",
+      "to": "donggok@-#1-1-212",
+      "origin": "human",
+      "similarity": 0.7175,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#3-6-29",
+      "to": "donggok@-#1-1-123",
+      "origin": "engine",
+      "similarity": 0.7214
+    },
+    {
+      "from": "cheonji@-#4-2-12",
+      "to": "donggok@-#1-1-482",
+      "origin": "human",
+      "similarity": 0.771,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-2-1",
+      "to": "donggok@-#1-1-447",
+      "origin": "human",
+      "similarity": 0.7687,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-3-11",
+      "to": "donggok@-#1-1-153",
+      "origin": "human",
+      "similarity": 0.7009,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-3-9",
+      "to": "donggok@-#1-1-153",
+      "origin": "engine",
+      "similarity": 0.7277
+    },
+    {
+      "from": "cheonji@-#4-5-20",
+      "to": "donggok@-#1-1-136",
+      "origin": "human",
+      "similarity": 0.7297,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-5-20",
+      "to": "donggok@-#1-1-299",
+      "origin": "human",
+      "similarity": 0.7556,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-5-20",
+      "to": "donggok@-#1-1-750",
+      "origin": "human",
+      "similarity": 0.7667,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-5-9",
+      "to": "donggok@-#1-1-176",
+      "origin": "human",
+      "similarity": 0.8186,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#4-6-23",
+      "to": "donggok@-#1-1-751",
+      "origin": "engine",
+      "similarity": 0.7133
+    },
+    {
+      "from": "cheonji@-#4-6-4",
+      "to": "donggok@-#1-1-163",
+      "origin": "engine",
+      "similarity": 0.7585
+    },
+    {
+      "from": "cheonji@-#4-9-1",
+      "to": "donggok@-#1-1-196",
+      "origin": "human",
+      "similarity": 0.7326,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#5-2-1",
+      "to": "donggok@-#1-1-187",
+      "origin": "human",
+      "similarity": 0.7071,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#5-2-1",
+      "to": "donggok@-#1-1-188",
+      "origin": "engine",
+      "similarity": 0.7153
+    },
+    {
+      "from": "cheonji@-#5-2-4",
+      "to": "donggok@-#1-1-474",
+      "origin": "engine",
+      "similarity": 0.7451
+    },
+    {
+      "from": "cheonji@-#5-5-20",
+      "to": "donggok@-#1-1-463",
+      "origin": "human",
+      "similarity": 0.727,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#5-5-42",
+      "to": "donggok@-#1-1-163",
+      "origin": "engine",
+      "similarity": 0.7147
+    },
+    {
+      "from": "cheonji@-#5-8-2",
+      "to": "donggok@-#1-1-478",
+      "origin": "engine",
+      "similarity": 0.7105
+    },
+    {
+      "from": "cheonji@-#6-1-18",
+      "to": "donggok@-#1-1-194",
+      "origin": "human",
+      "similarity": 0.7092,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#6-1-19",
+      "to": "donggok@-#1-1-195",
+      "origin": "engine",
+      "similarity": 0.7026
+    },
+    {
+      "from": "cheonji@-#6-5-3",
+      "to": "donggok@-#1-1-226",
+      "origin": "human",
+      "similarity": 0.7066,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#6-6-25",
+      "to": "donggok@-#1-1-231",
+      "origin": "human",
+      "similarity": 0.7265,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#6-7-27",
+      "to": "donggok@-#1-1-239",
+      "origin": "engine",
+      "similarity": 0.7976
+    },
+    {
+      "from": "cheonji@-#6-7-5",
+      "to": "donggok@-#1-1-231",
+      "origin": "human",
+      "similarity": 0.7398,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#6-7-9",
+      "to": "donggok@-#1-1-234",
+      "origin": "engine",
+      "similarity": 0.861
+    },
+    {
+      "from": "cheonji@-#7-14-20",
+      "to": "donggok@-#1-1-254",
+      "origin": "engine",
+      "similarity": 0.726
+    },
+    {
+      "from": "cheonji@-#7-3-10",
+      "to": "donggok@-#1-1-471",
+      "origin": "human",
+      "similarity": 0.7219,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#7-3-14",
+      "to": "donggok@-#1-1-463",
+      "origin": "human",
+      "similarity": 0.7864,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#7-4-19",
+      "to": "donggok@-#1-1-164",
+      "origin": "human",
+      "similarity": 0.7041,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#7-5-18",
+      "to": "donggok@-#1-1-463",
+      "origin": "human",
+      "similarity": 0.7033,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#7-6-30",
+      "to": "donggok@-#1-1-739",
+      "origin": "engine",
+      "similarity": 0.7133
+    },
+    {
+      "from": "cheonji@-#8-12-4",
+      "to": "donggok@-#1-1-338",
+      "origin": "human",
+      "similarity": 0.7213,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-14-10",
+      "to": "donggok@-#1-1-425",
+      "origin": "human",
+      "similarity": 0.7418,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-14-14",
+      "to": "donggok@-#1-1-421",
+      "origin": "human",
+      "similarity": 0.7088,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-15-1",
+      "to": "donggok@-#1-1-344",
+      "origin": "human",
+      "similarity": 0.7056,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-15-7",
+      "to": "donggok@-#1-1-346",
+      "origin": "human",
+      "similarity": 0.7739,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-17-15",
+      "to": "donggok@-#1-1-355",
+      "origin": "human",
+      "similarity": 0.7464,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-18-15",
+      "to": "donggok@-#1-1-205",
+      "origin": "human",
+      "similarity": 0.7093,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-19-18",
+      "to": "donggok@-#1-1-92",
+      "origin": "engine",
+      "similarity": 0.7308
+    },
+    {
+      "from": "cheonji@-#8-2-11",
+      "to": "donggok@-#1-1-271",
+      "origin": "engine",
+      "similarity": 0.7109
+    },
+    {
+      "from": "cheonji@-#8-2-3",
+      "to": "donggok@-#1-1-274",
+      "origin": "engine",
+      "similarity": 0.7227
+    },
+    {
+      "from": "cheonji@-#8-2-4",
+      "to": "donggok@-#1-1-274",
+      "origin": "engine",
+      "similarity": 0.7856
+    },
+    {
+      "from": "cheonji@-#8-2-5",
+      "to": "donggok@-#1-1-274",
+      "origin": "engine",
+      "similarity": 0.7012
+    },
+    {
+      "from": "cheonji@-#8-2-6",
+      "to": "donggok@-#1-1-274",
+      "origin": "human",
+      "similarity": 0.7633,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-2-7",
+      "to": "donggok@-#1-1-274",
+      "origin": "human",
+      "similarity": 0.7001,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-20-16",
+      "to": "donggok@-#1-1-348",
+      "origin": "human",
+      "similarity": 0.83,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-20-2",
+      "to": "donggok@-#1-1-359",
+      "origin": "human",
+      "similarity": 0.771,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-3-10",
+      "to": "donggok@-#1-1-275",
+      "origin": "human",
+      "similarity": 0.8231,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-3-19",
+      "to": "donggok@-#1-1-278",
+      "origin": "engine",
+      "similarity": 0.7092
+    },
+    {
+      "from": "cheonji@-#8-3-1",
+      "to": "donggok@-#1-1-272",
+      "origin": "human",
+      "similarity": 0.7219,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-3-3",
+      "to": "donggok@-#1-1-272",
+      "origin": "engine",
+      "similarity": 0.7161
+    },
+    {
+      "from": "cheonji@-#8-4-9",
+      "to": "donggok@-#1-1-281",
+      "origin": "human",
+      "similarity": 0.7384,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-6-13",
+      "to": "donggok@-#1-1-286",
+      "origin": "human",
+      "similarity": 0.7358,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-6-19",
+      "to": "donggok@-#1-1-289",
+      "origin": "human",
+      "similarity": 0.7912,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-7-29",
+      "to": "donggok@-#1-1-432",
+      "origin": "human",
+      "similarity": 0.7006,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-7-8",
+      "to": "donggok@-#1-1-351",
+      "origin": "human",
+      "similarity": 0.7173,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#8-8-1",
+      "to": "donggok@-#1-1-331",
+      "origin": "human",
+      "similarity": 0.7306,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-10-20",
+      "to": "donggok@-#1-1-705",
+      "origin": "human",
+      "similarity": 0.7579,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-10-21",
+      "to": "donggok@-#1-1-710",
+      "origin": "human",
+      "similarity": 0.7982,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-10-29",
+      "to": "donggok@-#1-1-736",
+      "origin": "engine",
+      "similarity": 0.76
+    },
+    {
+      "from": "cheonji@-#9-10-5",
+      "to": "donggok@-#1-1-701",
+      "origin": "engine",
+      "similarity": 0.7164
+    },
+    {
+      "from": "cheonji@-#9-10-6",
+      "to": "donggok@-#1-1-699",
+      "origin": "human",
+      "similarity": 0.7677,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-10-9",
+      "to": "donggok@-#1-1-687",
+      "origin": "engine",
+      "similarity": 0.7319
+    },
+    {
+      "from": "cheonji@-#9-11-26",
+      "to": "donggok@-#1-1-281",
+      "origin": "human",
+      "similarity": 0.7768,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-11-27",
+      "to": "donggok@-#1-1-417",
+      "origin": "human",
+      "similarity": 0.7369,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-11-27",
+      "to": "donggok@-#1-1-463",
+      "origin": "human",
+      "similarity": 0.8083,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-11-28",
+      "to": "donggok@-#1-1-416",
+      "origin": "human",
+      "similarity": 0.7747,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-11-32",
+      "to": "donggok@-#1-1-416",
+      "origin": "engine",
+      "similarity": 0.7226
+    },
+    {
+      "from": "cheonji@-#9-11-33",
+      "to": "donggok@-#1-1-420",
+      "origin": "engine",
+      "similarity": 0.7083
+    },
+    {
+      "from": "cheonji@-#9-11-34",
+      "to": "donggok@-#1-1-416",
+      "origin": "engine",
+      "similarity": 0.715
+    },
+    {
+      "from": "cheonji@-#9-2-18",
+      "to": "donggok@-#1-1-403",
+      "origin": "human",
+      "similarity": 0.703,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-3-27",
+      "to": "donggok@-#1-1-426",
+      "origin": "human",
+      "similarity": 0.7072,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-3-37",
+      "to": "donggok@-#1-1-426",
+      "origin": "engine",
+      "similarity": 0.7152
+    },
+    {
+      "from": "cheonji@-#9-5-66",
+      "to": "donggok@-#1-1-163",
+      "origin": "engine",
+      "similarity": 0.7295
+    },
+    {
+      "from": "cheonji@-#9-6-1",
+      "to": "donggok@-#1-1-199",
+      "origin": "human",
+      "similarity": 0.7784,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-6-9",
+      "to": "donggok@-#1-1-204",
+      "origin": "human",
+      "similarity": 0.7463,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-7-38",
+      "to": "donggok@-#1-1-410",
+      "origin": "engine",
+      "similarity": 0.7035
+    },
+    {
+      "from": "cheonji@-#9-7-41",
+      "to": "donggok@-#1-1-411",
+      "origin": "engine",
+      "similarity": 0.7141
+    },
+    {
+      "from": "cheonji@-#9-7-42",
+      "to": "donggok@-#1-1-411",
+      "origin": "engine",
+      "similarity": 0.7061
+    },
+    {
+      "from": "cheonji@-#9-9-10",
+      "to": "donggok@-#1-1-668",
+      "origin": "human",
+      "similarity": 0.7876,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-9-14",
+      "to": "donggok@-#1-1-673",
+      "origin": "human",
+      "similarity": 0.7932,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-9-20",
+      "to": "donggok@-#1-1-678",
+      "origin": "human",
+      "similarity": 0.7299,
+      "by": "jsbooks-curator"
+    },
+    {
+      "from": "cheonji@-#9-9-29",
+      "to": "donggok@-#1-1-312",
+      "origin": "engine",
+      "similarity": 0.7196
+    }
+  ]
+}
